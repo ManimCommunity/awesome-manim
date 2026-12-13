@@ -140,6 +140,9 @@
 - Kolibril
   - [Read The Docs](https://flyingframes.readthedocs.io/en/latest/)
   - [YouTube](https://www.youtube.com/channel/UCq-aIJ8sN1-G2ZzIyWYostw)
+- Learnimate
+  - [YouTube](https://www.youtube.com/@learnimatehq)
+  - [Website](https://learnimate.dev/)
 - LearnWithManim
   - [YouTube](https://www.youtube.com/channel/UCbinG0Q-7SXQgt_pU82AYbA)
 - Lines That Connect
