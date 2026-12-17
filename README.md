@@ -372,5 +372,5 @@ Again, thank you for contributing to our project by using Manim in your videos t
 ## AI Policy
 
 Our mission at Awesome Manim is to showcase different content creators in the Manim community and share our passion for math and related topics. Therefore, due to the current surge of AI YouTube channels which generate multiple videos per day, the maintainers of Awesome Manim reserve the right to filter out channels when they pose a risk of flooding our webpage with mass-generated videos, leaving no room for the content of other Manim creators:
-- If you submit a request to add an AI channel with mass-generated videos, the maintainers reserve the right to reject the request.
+- If you submit a request to add a channel with mass-generated videos, the maintainers reserve the right to reject the request.
 - If a channel that is already in our list starts uploading mass-generated videos which displace other content creators in our webpage, the maintainers reserve the right to remove the channel from the list.
