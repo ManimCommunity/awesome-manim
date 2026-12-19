@@ -34,6 +34,8 @@
   - [YouTube](https://www.youtube.com/@hdoMRIphysics)
   - [Substack Newsletter](https://hdomriphysics.substack.com/about)
   - [Website](https://hdocmsu.github.io/)
+- ardyXplains
+  - [YouTube](https://www.youtube.com/@ardy_Xplains)
 - Benjamin Hackl
   - [YouTube](https://www.youtube.com/channel/UC-PzdUy0Y5biP7EjQ1TtI_g)
   - [Twitch](https://twitch.tv/behackl)
