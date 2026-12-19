@@ -368,3 +368,9 @@ Contributing is really simple! Please follow these steps:
 5. After your changes are approved and merged into the repo, you should be able to see your YouTube videos on the website after some hours or the next day!
 
 Again, thank you for contributing to our project by using Manim in your videos to make awesome math content.
+
+## AI Policy
+
+Our mission at Awesome Manim is to showcase content creators in the Manim community. Therefore, the maintainers of Awesome Manim reserve the right to filter out channels which pose a risk of flooding our webpage with mass-generated videos, leaving no room for other Manim creators:
+- If you submit a request to add a channel with mass-generated videos, the maintainers reserve the right to reject the request.
+- If a channel that is already in our list starts uploading mass-generated videos, the maintainers reserve the right to remove the channel from the list.
